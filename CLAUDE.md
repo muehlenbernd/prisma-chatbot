@@ -5,7 +5,7 @@
 A conversational AI demo featuring **Prisma** — a chatbot that responds to
 users while simultaneously evaluating them on social/pragmatic dimensions.
 Built as a research-facing artifact accompanying published work on LLM social
-perception (CMCL 2026; EMNLP 2026, under review).
+perception (CMCL 2026); a follow-up study is in preparation.
 
 **PRISMA** stands for *Pragmatic Real-time Inference of Social Meaning in
 Agents*.
@@ -13,7 +13,7 @@ Agents*.
 **Tagline:** "Have you ever wondered what your chatbot thinks about you?"
 
 **Live demo:** [HF Space link — to be added]
-**Research papers:** [CMCL link — to be added] | [EMNLP link — pending]
+**Research papers:** [CMCL link — to be added] | Follow-up study: manuscript in preparation
 
 ## Project Goals
 
@@ -63,7 +63,7 @@ general-purpose set chosen to produce meaningful variance across diverse
 conversational inputs. v2 will allow users to pick up to six attributes 
 from an extended list (candidates include: pushy, knowledgeable, 
 well-prepared, helpful, pedantic, arrogant, warm, evasive — to be 
-finalized). The CMCL/EMNLP-specific attributes (pedantic, well-prepared) 
+finalized). The CMCL-specific attributes (pedantic, well-prepared) 
 move to the extended list since they only activate around precision-
 related stimuli.
 

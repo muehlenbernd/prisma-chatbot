@@ -83,7 +83,7 @@ and consumed by the prompt builder, the parser, and the UI renderer.
 The set is intentionally a **general-purpose** one, chosen to produce
 meaningful variance across the diverse, unconstrained conversational
 inputs a public demo will receive. It is **not** identical to the
-attribute set used in the CMCL 2026 / EMNLP 2026 studies: the
+attribute set used in the CMCL 2026 study: the
 research-specific dimensions there (notably *pedantic* and
 *well-prepared*) are highly informative around precision-related
 stimuli but produce flat scores in casual chat, which would make the

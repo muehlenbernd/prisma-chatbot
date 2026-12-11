@@ -6,7 +6,7 @@
 
 ## The research
 
-> **TODO:** Short, accessible summary of the CMCL/EMNLP findings on LLM
+> **TODO:** Short, accessible summary of the CMCL 2026 findings on LLM
 > social perception: do LLMs evaluate speakers based on linguistic choices
 > the way humans do?
 

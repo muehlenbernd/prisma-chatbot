@@ -22,11 +22,11 @@ short_description: Have you ever wondered what your chatbot thinks about you?
 
 **PRISMA** — **P**ragmatic **R**eal-time **I**nference of **S**ocial **M**eaning in **A**gents — is a conversational demo that flips the usual chatbot dynamic: while you talk to *Prisma*, she also forms impressions of you based on how you write. As the conversation unfolds, her assessment updates turn by turn. You can open the impressions panel at any time to see her current view — and scroll back to see how it evolved.
 
-This project is a research-facing artifact accompanying published work on LLM social perception (CMCL 2026; EMNLP 2026, under review).
+This project is a research-facing artifact accompanying published work on LLM social perception (CMCL 2026); a follow-up study is in preparation.
 
 **Live demo:** [huggingface.co/spaces/RolandM/prisma-chatbot](https://huggingface.co/spaces/RolandM/prisma-chatbot)
 
-**Research papers:** [CMCL 2026 (arXiv)](https://arxiv.org/abs/2604.02512) · EMNLP 2026 — under review
+**Research papers:** [CMCL 2026 (arXiv)](https://arxiv.org/abs/2604.02512) · Follow-up study: manuscript in preparation
 
 ---
 
@@ -65,7 +65,7 @@ Each is rated 1–7, displayed with both a numeric score and a verbal intensifie
 
 ## Research context
 
-The project is grounded in ongoing work investigating whether LLMs evaluate speakers based on linguistic choices in ways comparable to human listeners. Does *"I'll be there at 7:03"* vs. *"around 7"* shift perceived competence or pedantry? Does formal phrasing read as more competent regardless of content? The CMCL 2026 paper calibrates several open-source models on a battery of such pragmatic and sociolinguistic tasks; the EMNLP 2026 submission extends this to controlled experimental designs on speaker motive attribution.
+The project is grounded in ongoing work investigating whether LLMs evaluate speakers based on linguistic choices in ways comparable to human listeners. Does *"I'll be there at 7:03"* vs. *"around 7"* shift perceived competence or pedantry? Does formal phrasing read as more competent regardless of content? The CMCL 2026 paper calibrates several open-source models on a battery of such pragmatic and sociolinguistic tasks. A follow-up study, currently in preparation, extends this to controlled experimental designs on speaker motive attribution.
 
 Prisma takes this research and makes it interactive: rather than aggregating model judgments across thousands of stimuli, it surfaces a single model's running social perception in real time, for a real user.
 
