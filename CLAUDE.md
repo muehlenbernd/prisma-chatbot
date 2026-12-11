@@ -13,7 +13,7 @@ Agents*.
 **Tagline:** "Have you ever wondered what your chatbot thinks about you?"
 
 **Live demo:** [HF Space link — to be added]
-**Research papers:** [CMCL link — to be added] | Follow-up study: manuscript in preparation
+**Research papers:** [CMCL 2026 (Proceedings)](https://doi.org/10.63317/4znakjz42poe) · [arXiv](https://arxiv.org/abs/2604.02512) · Follow-up study: manuscript in preparation
 
 ## Project Goals
 

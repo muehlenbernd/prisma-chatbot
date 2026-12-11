@@ -26,7 +26,7 @@ This project is a research-facing artifact accompanying published work on LLM so
 
 **Live demo:** [huggingface.co/spaces/RolandM/prisma-chatbot](https://huggingface.co/spaces/RolandM/prisma-chatbot)
 
-**Research papers:** [CMCL 2026 (arXiv)](https://arxiv.org/abs/2604.02512) · Follow-up study: manuscript in preparation
+**Research papers:** [CMCL 2026 (Proceedings)](https://doi.org/10.63317/4znakjz42poe) · [arXiv](https://arxiv.org/abs/2604.02512) · Follow-up study: manuscript in preparation
 
 ---
 
